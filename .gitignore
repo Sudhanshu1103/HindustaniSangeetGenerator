@@ -1,0 +1,25 @@
+# Build directories
+bin/
+build/
+*.class
+*.jar
+*.exe
+
+# IDE
+.settings/
+.project
+.classpath
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.swp
+*.swo
+*~
